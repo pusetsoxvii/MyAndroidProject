@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="first_name_hint">Enter First Name</string>
+    <string name="last_name_hint">Enter Last Name</string>
+    <string name="submit_button">Submit</string>
+    <string name="display_text">Your name will appear here</string>
+    <string name="validation_error">Please enter at least one name</string>
+    <string name="greeting_format">Hello, %1$s!</string>
+</resources>
